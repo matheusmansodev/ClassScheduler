@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ClassScheduler.Application/ClassScheduler.Application.csproj" />
+  <Project Path="ClassScheduler.Domain/ClassScheduler.Domain.csproj" />
+  <Project Path="ClassScheduler.Infrastructure/ClassScheduler.Infrastructure.csproj" />
+  <Project Path="ClassScheduler/ClassScheduler.API.csproj" />
+</Solution>
